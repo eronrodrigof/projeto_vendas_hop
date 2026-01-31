@@ -1,0 +1,12 @@
+{
+  "virtualPath": "",
+  "loggingParentsOnly": false,
+  "name": "ProjetoVenda-Log",
+  "workflowToLog": [],
+  "intervalInSeconds": "30",
+  "executingPeriodically": false,
+  "pipelineFilename": "${PROJECT_HOME}/pipelines/Extras/WFLogs.hpl",
+  "executingAtEnd": true,
+  "enabled": true,
+  "executingAtStart": true
+}
